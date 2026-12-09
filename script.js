@@ -112,3 +112,8 @@ if ("IntersectionObserver" in window) {
     });
 }
 
+
+/* Preselección de especialidad desde las páginas de servicios. */
+const areaElegida = new URLSearchParams(window.location.search).get("area");
+const selectorArea = document.getElementById("area");
+if (selectorArea && areaElegida && Array.from(selectorArea.options).some(o => o.value === areaElegida)) selectorArea.value = areaElegida;
