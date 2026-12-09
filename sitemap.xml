@@ -1,12 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <url>
-    <loc>https://lemalexperu.github.io/lemalex-peru/</loc>
-    <lastmod>2026-07-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/servicios/derecho-societario.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/servicios/contratos.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/servicios/derecho-patrimonial.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/servicios/plaft.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/servicios/compliance.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/servicios/derecho-financiero.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/servicios/consumidor-y-marcas.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/servicios/factoring.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/servicios/casas-de-cambio.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://lemalexperu.github.io/lemalex-peru/servicios/asesoria-mensual.html</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>
